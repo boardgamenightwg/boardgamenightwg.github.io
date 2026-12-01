@@ -37,6 +37,14 @@ A free meetup with robot demos, networking, and a talk by SKIP's Patrick Franks 
 
 [More info / RSVP →](https://luma.com/k2jvkz3f)
 
+### Physical AI for Science Summit <span class="badge badge-robotics">🤖 Robotics</span>
+**When:** December 5, 2026 @ 9:00 AM – 7:00 PM PST on Luma; the [organizer's agenda](https://www.worldwide-studios.org/summit/aiscience-dec5) lists a 6:30 PM finish \
+**Where:** San Francisco, CA (exact address shared after registration) \
+**Host:** Worldwide Studios \
+A one-day summit with lab automation talks, hands-on workshops, and hardware demos. Tickets are paid and registration requires host approval; check Luma for availability.
+
+[More info / RSVP →](https://luma.com/29ib5l2r)
+
 ### 2026 IEEE-RAS International Conference on Humanoid Robots <span class="badge badge-robotics">🤖 Robotics</span>
 **When:** December 6–9, 2026, program hours vary \
 **Where:** Santa Clara Convention Center, 5001 Great America Pkwy, Santa Clara, CA 95054 \
@@ -94,6 +102,14 @@ The 23rd Robotics: Science and Systems conference brings together robotics resea
 The IEEE/RSJ International Conference on Intelligent Robots and Systems explores human-centric robots for sustainable life, including cooperative robotics, digital transformation, and sustainability.
 
 [More info / RSVP →](https://2027.ieee-iros.org/)
+
+### IMTS 2028 <span class="badge badge-robotics">🤖 Robotics</span>
+**When:** September 11–16, 2028; daily hours not yet announced (Central time) \
+**Where:** McCormick Place, 2301 S. Lake Shore Drive, Chicago, IL 60616 \
+**Host:** AMT – The Association For Manufacturing Technology \
+Save the date for the International Manufacturing Technology Show, a trade show featuring industrial automation, manufacturing equipment, and software.
+
+[More info →](https://www.imts.com/show/AboutTheShow.cfm)
 
 ## Submit Your Event {#submit-your-event}
 
