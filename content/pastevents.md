@@ -2,10 +2,20 @@
 title = "📆📷 Past Events"
 +++
 
+# 11/19/2026 - Bay Area
+Formic \
+936 61st St, \
+Oakland, CA 94608
+
 # 10/20/2026 - Boston
 Fab Hub Kendall \
 315 Main Street, Floor 2, \
 Kendall Square, Cambridge, MA 02142
+
+# 10/15/2026 - Bay Area
+Polymath Robotics \
+375 Alabama St #360, \
+San Francisco, CA 94110
 
 # 09/03/2026 - Bay Area
 Dusty Robotics \
