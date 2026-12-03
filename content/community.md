@@ -29,14 +29,6 @@ A talk on the latest in legged locomotion, followed by an open lab tour.
 
 ## 🌉🌅 Bay Area
 
-### Bots, Bevs & Humanoids <span class="badge badge-robotics">🤖 Robotics</span>
-**When:** December 2, 2026 @ 6:00 PM – 8:45 PM PST on Luma; the organizer's agenda lists an 8:30 PM finish \
-**Where:** Hosted at Ultimate Bots, San Francisco, CA (exact location shared after registration) \
-**Host:** Silicon Valley Robotics \
-A free meetup with robot demos, networking, and a talk by SKIP's Patrick Franks on predicting human motion on real trails.
-
-[More info / RSVP →](https://luma.com/k2jvkz3f)
-
 ### Physical AI for Science Summit <span class="badge badge-robotics">🤖 Robotics</span>
 **When:** December 5, 2026 @ 9:00 AM – 7:00 PM PST on Luma; the [organizer's agenda](https://www.worldwide-studios.org/summit/aiscience-dec5) lists a 6:30 PM finish \
 **Where:** San Francisco, CA (exact address shared after registration) \
