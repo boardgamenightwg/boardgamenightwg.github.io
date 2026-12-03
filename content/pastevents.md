@@ -2,6 +2,11 @@
 title = "📆📷 Past Events"
 +++
 
+# 11/19/2026 - Bay Area
+Formic \
+936 61st St, \
+Oakland, CA 94608
+
 # 10/20/2026 - Boston
 Fab Hub Kendall \
 315 Main Street, Floor 2, \
