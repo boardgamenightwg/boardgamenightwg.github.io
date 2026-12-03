@@ -24,15 +24,14 @@ title = "🌅🌉 Bay Area"
 **909 San Rafael Ave** \
 **Mountain View, CA 94043**
 
-TBD: Food/drink info \
+Join us! We'll have some Costco Pizza, soft drinks and board games on hand. \
+Bring more of your favorite games!
 
 ## When
-Thursday, December 10, 2026 @ 5:30 pm - TBD
+Thursday, December 10, 2026 @ 5:30 pm
 
 ## RSVP
-TBD: Luma RSVP link \
+There is no Luma RSVP link for this event.
 
 ## Access
-TBD: Access/entry instructions \
-
 <iframe src="https://maps.google.com/maps?q=909+San+Rafael+Ave+Mountain+View+CA+94043&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
