@@ -3,7 +3,7 @@
     {
       "careers_url": "https://www.amazon.jobs/content/en/teams/ftr/amazon-robotics",
       "id": "amazon-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -55,7 +55,7 @@
     {
       "careers_url": "https://www.ambirobotics.com/careers",
       "id": "ambi-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Berkeley, CA",
@@ -77,11 +77,6 @@
           "date": "2026-09-17",
           "headline": "Ambi Robotics reports deploying its AmbiOS agentic harness to solve a production package-placement problem.",
           "url": "https://www.ambirobotics.com/blog/agentic-robotics"
-        },
-        {
-          "date": "2026-08-26",
-          "headline": "Ambi Robotics introduces CARGO, a reinforcement-learned Physical AI model for industrial package stacking.",
-          "url": "https://www.ambirobotics.com/blog/cargo-physical-ai-stacking"
         }
       ],
       "regions": [
@@ -93,7 +88,7 @@
     {
       "careers_url": "https://www.analog.com/en/careers.html",
       "id": "analog-devices",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -106,6 +101,11 @@
       },
       "name": "Analog Devices (Analog Garage)",
       "news": [
+        {
+          "date": "2026-12-02",
+          "headline": "Analog Devices launches Project Solas AI-native engineering resources and an AI Marketplace, including portable-robotics workflows.",
+          "url": "https://www.analog.com/en/newsroom/press-releases/2026/12-2-26-project-solas-advancing-ai-native-engineering.html"
+        },
         {
           "date": "2026-11-03",
           "headline": "Analog Devices completes its acquisition of Alif Semiconductor, adding AI-native microcontrollers and fusion processors.",
@@ -130,11 +130,6 @@
           "date": "2026-10-07",
           "headline": "Analog Devices, Moet Hennessy and UC Davis announce AI-enabled chemical sensing collaboration for wine quality.",
           "url": "https://investor.analog.com/news-releases/news-release-details/moet-hennessy-analog-devices-and-uc-davis-join-forces-advance/"
-        },
-        {
-          "date": "2026-09-09",
-          "headline": "Analog Devices agrees to acquire Alif Semiconductor to expand AI-native processing for physical intelligence.",
-          "url": "https://www.analog.com/en/newsroom/press-releases/2026/9-9-2026-adi-to-acquire-alif-semiconductor.html"
         }
       ],
       "regions": [
@@ -146,7 +141,7 @@
     {
       "careers_url": "https://www.apex.ai/careers",
       "id": "apex-ai",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Palo Alto, CA",
@@ -174,7 +169,7 @@
     {
       "careers_url": "https://www.bearrobotics.ai/careers",
       "id": "bear-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Redwood City, CA",
@@ -212,7 +207,7 @@
     {
       "careers_url": "https://www.berkshiregrey.com/careers/",
       "id": "berkshire-grey",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Bedford, MA",
@@ -254,6 +249,11 @@
       "name": "Bonsai Robotics",
       "news": [
         {
+          "date": "2026-11-19",
+          "headline": "Bonsai Robotics says AVA Tractor now sells and supports its autonomous vineyard equipment across Napa and Sonoma.",
+          "url": "https://bonsairobotics.ai/news/napa-grower-betting-on-vineyard-autonomy/"
+        },
+        {
           "date": "2026-10-20",
           "headline": "Reservoir names Bonsai Robotics a member of its planned Washington farm-testing community, expected to open in spring 2027.",
           "url": "https://reservoir.co/reservoir-farms-expands-to-washington-state-to-accelerate-physical-ai-for-tree-fruit-blueberries-and-critical-high-value-crops/"
@@ -273,7 +273,7 @@
     {
       "careers_url": "https://bostondynamics.com/careers/",
       "id": "boston-dynamics",
-      "last_verified": "2026-11-01",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Waltham, MA",
@@ -286,6 +286,26 @@
       },
       "name": "Boston Dynamics",
       "news": [
+        {
+          "date": "2026-12-08",
+          "headline": "Boston Dynamics adds Visual Vibration Inspection to Spot and Orbit 5.2 for detecting unusual machinery movements.",
+          "url": "https://bostondynamics.com/blog/introducing-visual-vibration-inspection/"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Boston Dynamics says its commercial Stretch fleet has autonomously unloaded more than 50 million boxes.",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/"
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Boston Dynamics expands GlobalFoundries Spot collaboration and plans onsite Atlas testing beginning in early 2027.",
+          "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Hyundai Motor Group affiliates and executive chair Chung Euisun buy SoftBank\u2019s remaining Boston Dynamics stake, The Korea Herald reports.",
+          "url": "https://www.koreaherald.com/article/10940043"
+        },
         {
           "date": "2026-11-09",
           "headline": "Boston Dynamics details a wheeled Atlas research testbed for improving actuator models and whole-body reinforcement learning.",
@@ -330,13 +350,13 @@
       "regions": [
         "boston"
       ],
-      "summary": "Hyundai-owned robotics company developing Spot inspection robots, Stretch logistics robots and Atlas humanoids.",
+      "summary": "Mobile robotics company building Spot, Stretch and Atlas, owned collectively by Hyundai Motor Group affiliates and Executive Chair Chung Euisun.",
       "website": "https://bostondynamics.com/"
     },
     {
       "careers_url": "https://www.cobaltai.com/careers/",
       "id": "cobalt-ai",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -349,6 +369,11 @@
       },
       "name": "Cobalt AI (Cobalt Robotics)",
       "news": [
+        {
+          "date": "2026-12-02",
+          "headline": "Cobalt AI publishes The Judgment Gap, a paper on policy-aware alarm monitoring and security decision-making.",
+          "url": "https://www.cobaltai.com/cobalt-ai-publishes-the-judgment-gap-why-physical-security-needs-fewer-alerts-and-better-calls/"
+        },
         {
           "date": "2026-10-22",
           "headline": "Publishes its 2026 Enterprise GSOC Report on alarm overload and security operations.",
@@ -369,7 +394,7 @@
     {
       "careers_url": "https://www.codemetal.ai/company#open-roles",
       "id": "code-metal",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -382,6 +407,11 @@
       },
       "name": "Code Metal",
       "news": [
+        {
+          "date": "2026-12-03",
+          "headline": "Code Metal reports that coding agents improve aggregate test coverage but struggle with larger projects and faithful C++-to-Rust test translation.",
+          "url": "https://www.codemetal.ai/news/coding-agents-write-more-tests-but-can-we-trust-them"
+        },
         {
           "date": "2026-11-06",
           "headline": "Code Metal publishes an internal C++-to-Rust benchmark comparing U.S. open-weight AI models for code translation.",
@@ -398,7 +428,7 @@
     {
       "careers_url": "https://jobs.lever.co/dexterity",
       "id": "dexterity",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Redwood City, CA",
@@ -420,7 +450,7 @@
     {
       "careers_url": "https://www.dustyrobotics.com/careers",
       "id": "dusty-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -463,7 +493,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/ekarobotics",
       "id": "eka-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Cambridge, MA",
@@ -491,7 +521,7 @@
     {
       "careers_url": "https://www.familiarmachines.com/careers",
       "id": "familiar-machines",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Woburn, MA",
@@ -503,7 +533,13 @@
         }
       },
       "name": "Familiar Machines & Magic",
-      "news": [],
+      "news": [
+        {
+          "date": "2026-12-10",
+          "headline": "Colin Angle says Familiar robots are interacting autonomously in the office, with consumer testing potentially starting in early 2027.",
+          "url": "https://www.techradar.com/science/robotics/im-trying-to-build-technology-that-helps-people-matter-more-again-colin-angle-on-why-the-humanoid-robot-makers-have-it-all-wrong"
+        }
+      ],
       "regions": [
         "boston"
       ],
@@ -513,7 +549,7 @@
     {
       "careers_url": "https://www.figure.ai/careers",
       "id": "figure",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Jose, CA",
@@ -526,6 +562,11 @@
       },
       "name": "Figure AI",
       "news": [
+        {
+          "date": "2026-11-25",
+          "headline": "Figure shows a Figure 03 retrieving an apple after its table is moved; CEO Brett Adcock describes the demonstration as zero-shot and fully autonomous.",
+          "url": "https://interestingengineering.com/ai-robotics/figure-counters-musks-staged-robot-claim"
+        },
         {
           "date": "2026-10-27",
           "headline": "T-Mobile says it is testing network-edge computing for portions of Figure\u2019s Helix S1 and S2 models.",
@@ -545,16 +586,6 @@
           "date": "2026-09-17",
           "headline": "Introduces Helix 2.5 and demonstrates zero-shot humanoid tasks in 30 previously unseen homes.",
           "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
-        },
-        {
-          "date": "2026-09-03",
-          "headline": "Signs Nscale compute partnership targeting NVIDIA Vera Rubin deployments beginning in 2027.",
-          "url": "https://www.figure.ai/news/figure-and-nscale-sign-strategic-partnership"
-        },
-        {
-          "date": "2026-08-25",
-          "headline": "Launches Index, a human-task video collection platform for training its Helix robot models.",
-          "url": "https://www.figure.ai/news/introducing-index"
         }
       ],
       "regions": [
@@ -583,11 +614,6 @@
           "date": "2026-10-14",
           "headline": "Introduces the Form Studio 1 resin 3D printer, with orders starting at $699 and shipping scheduled for November 16.",
           "url": "https://formlabs.com/company/press/formlabs-introduces-form-studio-1/"
-        },
-        {
-          "date": "2026-08-31",
-          "headline": "Partners with Nobel Biocare to distribute Form 4B and Form 4BL printers, resins and accessories in select markets.",
-          "url": "https://www.nobelbiocare.com/en-int/news/nobel-biocare-new-distribution-partnership-formlabs"
         }
       ],
       "regions": [
@@ -599,9 +625,14 @@
     {
       "careers_url": "https://foxglove.dev/careers",
       "id": "foxglove",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "name": "Foxglove",
       "news": [
+        {
+          "date": "2026-11-17",
+          "headline": "Foxglove launches Automations and Datasets for robot-data triage and versioned training sets.",
+          "url": "https://foxglove.dev/blog/from-field-failures-to-training-data-to-better-models"
+        },
         {
           "date": "2026-11-09",
           "headline": "Publishes cross-language MCAP benchmarks and reports substantial 2026 improvements to robot-data recording performance.",
@@ -611,11 +642,6 @@
           "date": "2026-10-06",
           "headline": "Introduces photorealistic 3D Maps for visualizing outdoor robot data alongside buildings and terrain.",
           "url": "https://foxglove.dev/blog/introducing-3d-maps-in-foxglove"
-        },
-        {
-          "date": "2026-08-18",
-          "headline": "Foxglove introduces its agentic data platform for physical AI.",
-          "url": "https://foxglove.dev/blog/introducing-the-agentic-data-platform-for-physical-ai"
         }
       ],
       "regions": [
@@ -627,7 +653,7 @@
     {
       "careers_url": null,
       "id": "gaia-ai",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "name": "Gaia AI",
       "news": [],
       "regions": [
@@ -639,7 +665,7 @@
     {
       "careers_url": "https://generalistai.com/careers",
       "id": "generalist-ai",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Mateo, CA",
@@ -661,9 +687,9 @@
       "name": "Generalist AI",
       "news": [
         {
-          "date": "2026-08-19",
-          "headline": "Generalist introduces GEN-1.5 for one-shot learning of physical tasks.",
-          "url": "https://generalistai.com/blog/gen-1.5"
+          "date": "2026-12-08",
+          "headline": "Generalist introduces GEN-1.6 to early-access partners, reporting more efficient pretraining and improved multimodal memory.",
+          "url": "https://generalistai.com/blog/gen-1.6"
         }
       ],
       "regions": [
@@ -676,7 +702,7 @@
     {
       "careers_url": "https://hello-robot.com/careers/",
       "id": "hello-robot",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Martinez, CA",
@@ -689,6 +715,11 @@
       },
       "name": "Hello Robot Inc",
       "news": [
+        {
+          "date": "2026-12-01",
+          "headline": "Hello Robot names co-founder Charlie Kemp CEO as Aaron Edsinger becomes board chair and strategic advisor.",
+          "url": "https://www.linkedin.com/posts/hello-robot-inc_hellorobot-assistiverobotics-activity-7533587813754355713-zet9"
+        },
         {
           "date": "2026-11-09",
           "headline": "Shares an open-source Stretch 4 adapter for Inspect Robots, including an experimental two-robot manipulation setup.",
@@ -719,7 +750,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/innate/",
       "id": "innate",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Palo Alto, CA",
@@ -747,7 +778,7 @@
     {
       "careers_url": "https://www.inorbit.ai/company",
       "id": "inorbit",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -775,7 +806,7 @@
     {
       "careers_url": "https://www.intrinsic.ai/careers",
       "id": "intrinsic",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -808,7 +839,7 @@
     {
       "careers_url": "https://careers.irobot.com/",
       "id": "irobot",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Bedford, MA",
@@ -825,11 +856,6 @@
           "date": "2026-10-07",
           "headline": "iRobot introduces five Roomba models in Taiwan, led by the Max 875 Combo.",
           "url": "https://irobot.tw/roomba-2026-new-models-guide/"
-        },
-        {
-          "date": "2026-09-04",
-          "headline": "iRobot unveils Roomba Duo dual-unit robot cleaning system at IFA 2026.",
-          "url": "https://media.irobot.com/2026-09-04-iRobot-Unveils-Roomba-R-Duo-at-IFA-2026,-Proving-the-Future-of-Floor-Care-Has-a-Familiar-Name"
         }
       ],
       "regions": [
@@ -841,7 +867,7 @@
     {
       "careers_url": "https://locusrobotics.com/company/careers/",
       "id": "locus-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Wilmington, MA",
@@ -854,6 +880,11 @@
       },
       "name": "Locus Robotics",
       "news": [
+        {
+          "date": "2026-12-10",
+          "headline": "Locus reports reaching 9 billion customer picks on November 24 as it marks a decade of warehouse automation.",
+          "url": "https://locusrobotics.com/resources/blog/10-years-locus-robotics-innovation/"
+        },
         {
           "date": "2026-10-29",
           "headline": "GOing reports HelloFresh expanded chilled-picking capacity in Phoenix with Locus robots adapted for refrigerated operation.",
@@ -879,7 +910,7 @@
     {
       "careers_url": "https://www.mathworks.com/company/jobs/opportunities.html",
       "id": "mathworks",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Santa Clara, CA",
@@ -900,6 +931,11 @@
       },
       "name": "MathWorks",
       "news": [
+        {
+          "date": "2026-12-03",
+          "headline": "MathWorks adds an AUTOSAR Classic component-authoring skill to its Simulink Agentic Toolkit, linking requirements and ARXML to models, tests and code generation.",
+          "url": "https://blogs.mathworks.com/simulink/2026/12/03/authoring-autosar-classic-software-components-with-the-simulink-agentic-toolkit/"
+        },
         {
           "date": "2026-11-11",
           "headline": "MathWorks opens a Linux ARM beta of MATLAB and Simulink for systems including Raspberry Pi 5 and NVIDIA DGX Spark.",
@@ -926,7 +962,7 @@
     {
       "careers_url": "https://ouster.com/company/careers",
       "id": "ouster",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -939,6 +975,21 @@
       },
       "name": "Ouster",
       "news": [
+        {
+          "date": "2026-12-10",
+          "headline": "Ouster BlueCity selected for the University of Michigan's USDOT-funded SAFETI intersection crash-prevention project.",
+          "url": "https://investors.ouster.com/news-releases/news-release-details/university-michigan-wins-usdot-federal-grant-next-gen"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "Ouster subsidiary Stereolabs launches rugged ZED R stereo and monocular AI cameras for off-road and industrial machines.",
+          "url": "https://investors.ouster.com/news-releases/news-release-details/stereolabs-launches-zed-r-series-rugged-ai-cameras-road-and"
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Nashville selects Ouster BlueCity with Rev8 lidar for a second expansion covering 100 additional intersections.",
+          "url": "https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic"
+        },
         {
           "date": "2026-11-10",
           "headline": "Indra selects Ouster lidar for global electronic toll collection projects, building on Rev7 deployments in the Americas and Europe.",
@@ -979,7 +1030,7 @@
     {
       "careers_url": "https://www.pi.website/join-us",
       "id": "physical-intelligence",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -1012,7 +1063,7 @@
     {
       "careers_url": "https://www.picklerobot.com/careers",
       "id": "pickle-robot-company",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -1024,13 +1075,7 @@
         }
       },
       "name": "Pickle Robot Company",
-      "news": [
-        {
-          "date": "2026-08-18",
-          "headline": "Pickle Robot plans to offer its Dill Autonomy Engine as a standalone platform for other robot developers.",
-          "url": "https://mgmtboston.com/news/pickle-robot-dill-autonomy-engine-platform"
-        }
-      ],
+      "news": [],
       "regions": [
         "boston"
       ],
@@ -1040,7 +1085,7 @@
     {
       "careers_url": "https://www.ycombinator.com/companies/polymath-robotics/jobs",
       "id": "polymath-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -1052,13 +1097,7 @@
         }
       },
       "name": "Polymath Robotics",
-      "news": [
-        {
-          "date": "2026-09-09",
-          "headline": "Polymath announces its founding role in the Open Source Safety Consortium, sharing robotics safety evidence and a protective-stop prototype.",
-          "url": "https://discourse.openrobotics.org/t/open-source-safety-consortium-sharing-safety-evidence-not-just-code/57992"
-        }
-      ],
+      "news": [],
       "regions": [
         "bay"
       ],
@@ -1068,7 +1107,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/reframesystems",
       "id": "reframe-systems",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "North Billerica, MA",
@@ -1082,6 +1121,11 @@
       "name": "Reframe Systems",
       "news": [
         {
+          "date": "2026-11-11",
+          "headline": "Reframe confirms its 115,000-square-foot FAB1 robotic fabrication center in Billerica came online in October.",
+          "url": "https://www.reframe.systems/post/reframe-named-to-the-informations-50-most-promising-startups-of-2026"
+        },
+        {
           "date": "2026-10-26",
           "headline": "Reframe reports setting the first modular home at its Adams Circle development in Devens.",
           "url": "https://www.linkedin.com/posts/reframe-systems_last-thursday-we-set-our-first-home-at-adams-activity-7520470700663685120-3Yqp"
@@ -1090,11 +1134,6 @@
           "date": "2026-10-22",
           "headline": "Devens Forward reports construction progress on Reframe's 12-home Adams Circle development, with first delivery still ahead.",
           "url": "https://devensforward.com/blog/376-sustainable-business-spotlight:-reframe-systems"
-        },
-        {
-          "date": "2026-08-31",
-          "headline": "Reframe raises $40 million to scale robotic homebuilding microfactories.",
-          "url": "https://www.therobotreport.com/reframe-systems-raises-40m-scale-robotic-microfactories-home-building/"
         }
       ],
       "regions": [
@@ -1120,6 +1159,16 @@
       "name": "Robotics and AI Institute",
       "news": [
         {
+          "date": "2026-12-01",
+          "headline": "The Robotics and AI Institute demonstrates autonomous trail navigation on its research bicycle robot.",
+          "url": "https://rai-inst.com/resources/blog/trailblazing-achieving-high-speed-autonomous-navigation-on-unstructured-trails/"
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "The Robot Report says SoftBank completed its purchase of the Robotics and AI Institute; SoftBank declined to comment.",
+          "url": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/"
+        },
+        {
           "date": "2026-11-02",
           "headline": "RAI details CoRL research on humanoid loco-manipulation, online robot mapping and zero-shot task planning.",
           "url": "https://rai-inst.com/resources/blog/corl-2026-publication-and-workshop-round-up/"
@@ -1144,7 +1193,7 @@
     {
       "careers_url": "https://www.simberobotics.com/about/work-at-simbe",
       "id": "simbe-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "Burlingame, CA",
@@ -1157,6 +1206,16 @@
       },
       "name": "Simbe Robotics",
       "news": [
+        {
+          "date": "2026-12-07",
+          "headline": "The Aspen Times reports Simbe's Tally robots are operating at Kroger-owned City Market stores across Colorado's Western Slope.",
+          "url": "https://www.aspentimes.com/news/colorado-city-market-tally-robot-employee/"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Simbe promotes Caitlin Allen to chief marketing officer as it expands its retail robotics and Store Intelligence business.",
+          "url": "https://www.simberobotics.com/about/newsroom/simbe-elevates-caitlin-allen-to-chief-marketing-officer-as-physical-ai-scales-across-global-retail"
+        },
         {
           "date": "2026-11-10",
           "headline": "DeCicco & Sons expands Simbe's Tally-powered Store Intelligence platform chainwide across its New York and Connecticut stores.",
@@ -1182,7 +1241,7 @@
     {
       "careers_url": "https://www.skydio.com/careers",
       "id": "skydio",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Mateo, CA",
@@ -1195,6 +1254,16 @@
       },
       "name": "Skydio",
       "news": [
+        {
+          "date": "2026-11-19",
+          "headline": "Skydio opens a Toronto-based Canadian operation with local sales, support and Canadian cloud hosting.",
+          "url": "https://skydio.com/blog/skydio-opens-canada-office"
+        },
+        {
+          "date": "2026-11-18",
+          "headline": "Axon discloses a revised cash-heavy structure for its Skydio minority investment; the filing does not establish completion of the remaining transactions.",
+          "url": "https://sec.gov/Archives/edgar/data/1069183/000162828026074663/axon-20261113.htm"
+        },
         {
           "date": "2026-11-12",
           "headline": "Howard County Police expands its drone-response program with Axon Air DFR and Skydio X10 drones.",
@@ -1236,7 +1305,7 @@
     {
       "careers_url": "https://www.symbotic.com/careers/jobs/",
       "id": "symbotic",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Wilmington, MA",
@@ -1249,6 +1318,16 @@
       },
       "name": "Symbotic",
       "news": [
+        {
+          "date": "2026-12-03",
+          "headline": "Symbotic names Teddy Ort chief technology officer as James Kuffner moves to Symbotic Fellow.",
+          "url": "https://symbotic.com/news/symbotic-names-teddy-ort-as-chief-technology-officer"
+        },
+        {
+          "date": "2026-11-23",
+          "headline": "Symbotic reports $2.8 billion fiscal-year revenue and its first full year of GAAP profitability.",
+          "url": "https://ir.symbotic.com/news-releases/news-release-details/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"
+        },
         {
           "date": "2026-11-11",
           "headline": "Symbotic describes extending acquired warehouse-maintenance intelligence from European grocery operations into its U.S. operations.",
@@ -1273,7 +1352,7 @@
       "website": "https://www.symbotic.com/"
     },
     {
-      "careers_url": "https://jobs.lever.co/tutorintelligence",
+      "careers_url": "https://tutorintelligence.com/careers",
       "id": "tutor-intelligence",
       "last_verified": "2026-11-15",
       "locations": {
@@ -1282,8 +1361,8 @@
           "lat": 42.3652576,
           "lon": -71.1843234,
           "precision": "city",
-          "source_url": "https://jobs.lever.co/tutorintelligence/f772d72b-0662-410e-b708-ce7ed3b7f163",
-          "verified": "2026-10-04"
+          "source_url": "https://tutorintelligence.com/careers",
+          "verified": "2026-12-13"
         }
       },
       "name": "Tutor Intelligence",
@@ -1314,7 +1393,7 @@
     {
       "careers_url": "https://www.vecnarobotics.com/company/careers/",
       "id": "vecna-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "boston": {
           "label": "Waltham, MA",
@@ -1331,11 +1410,6 @@
           "date": "2026-10-09",
           "headline": "Robotics 24/7 reports on CaseFlow deployment results and warehouse picking improvements.",
           "url": "https://www.robotics247.com/article/vecna-robotics-advances-warehouse-case-picking-automation-with-caseflow"
-        },
-        {
-          "date": "2026-09-10",
-          "headline": "Vecna Robotics raises $31 million to scale flexible material-handling automation.",
-          "url": "https://www.vecnarobotics.com/news/vecna-robotics-raises-31-million-to-meet-demand-for-flexible-dock-to-dock-automation/"
         }
       ],
       "regions": [
@@ -1347,7 +1421,7 @@
     {
       "careers_url": "https://www.waldenrobotics.com/careers",
       "id": "walden-robotics",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -1394,7 +1468,7 @@
     {
       "careers_url": null,
       "id": "willow-garage",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "name": "Willow Garage (historical)",
       "news": [],
       "regions": [
@@ -1406,19 +1480,29 @@
     {
       "careers_url": "https://www.zipline.com/careers",
       "id": "zipline",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-13",
       "locations": {
         "bay": {
           "label": "South San Francisco, CA",
           "lat": 37.6535403,
           "lon": -122.4168664,
           "precision": "city",
-          "source_url": "https://www.zipline.com/open-roles/7904002003",
-          "verified": "2026-10-04"
+          "source_url": "https://www.zipline.com/privacy-policy",
+          "verified": "2026-12-13"
         }
       },
       "name": "Zipline",
       "news": [
+        {
+          "date": "2026-12-08",
+          "headline": "Zipline highlights preprint studies associating its African health-logistics programs with more treatment and fewer supply-related referrals.",
+          "url": "https://www.zipline.com/newsroom/more-treatment-fewer-referrals-new-research-on-zipline-s-health-impact-in-africa"
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Zipline launches Uber Eats drone delivery in the Houston area, with Dallas and additional cities planned.",
+          "url": "https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston"
+        },
         {
           "date": "2026-11-05",
           "headline": "Zipline raises $1.5 billion and announces a multiyear Walmart agreement to add 300 U.S. drone-delivery sites.",
@@ -1448,11 +1532,6 @@
           "date": "2026-09-22",
           "headline": "C\u00f4te d\u2019Ivoire approves an eight-year Zipline partnership to expand healthcare delivery to ten hubs.",
           "url": "https://www.zipline.com/newsroom/cote-d-ivoire-and-zipline-to-expand-ai-powered-health-logistics-infrastructure-to-10-distribution-hubs-reaching-12-million-people"
-        },
-        {
-          "date": "2026-08-17",
-          "headline": "Zipline announces an Uber Eats drone-delivery partnership and strategic investment from Uber, targeting expansion across U.S. markets.",
-          "url": "https://www.zipline.com/newsroom/zipline-will-make-1-million-deliveries-per-day-through-new-uber-partnership"
         }
       ],
       "regions": [
