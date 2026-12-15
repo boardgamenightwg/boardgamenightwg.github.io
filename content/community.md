@@ -29,14 +29,6 @@ A talk on the latest in legged locomotion, followed by an open lab tour.
 
 ## 🌉🌅 Bay Area
 
-### Physical AI for Science Summit <span class="badge badge-robotics">🤖 Robotics</span>
-**When:** December 5, 2026 @ 9:00 AM – 7:00 PM PST on Luma; the [organizer's agenda](https://www.worldwide-studios.org/summit/aiscience-dec5) lists a 6:30 PM finish \
-**Where:** San Francisco, CA (exact address shared after registration) \
-**Host:** Worldwide Studios \
-A one-day summit with lab automation talks, hands-on workshops, and hardware demos. Tickets are paid and registration requires host approval; check Luma for availability.
-
-[More info / RSVP →](https://luma.com/29ib5l2r)
-
 ### AUTONOMOUS 2027 <span class="badge badge-robotics">🤖 Robotics</span>
 **When:** April 13–14, 2027; daily hours not yet announced (Pacific time) \
 **Where:** Pier 27, James R. Herman Cruise Terminal, The Embarcadero, San Francisco, CA 94111 \
