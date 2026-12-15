@@ -2,6 +2,11 @@
 title = "📆📷 Past Events"
 +++
 
+# 12/10/2026 - Bay Area
+Dusty Robotics \
+909 San Rafael Ave, \
+Mountain View, CA 94043
+
 # 11/19/2026 - Bay Area
 Formic \
 936 61st St, \
