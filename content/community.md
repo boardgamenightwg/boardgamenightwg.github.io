@@ -29,14 +29,6 @@ A talk on the latest in legged locomotion, followed by an open lab tour.
 
 ## 🌉🌅 Bay Area
 
-### 2026 IEEE-RAS International Conference on Humanoid Robots <span class="badge badge-robotics">🤖 Robotics</span>
-**When:** December 6–9, 2026, program hours vary \
-**Where:** Santa Clara Convention Center, 5001 Great America Pkwy, Santa Clara, CA 95054 \
-**Host:** IEEE Robotics and Automation Society \
-A premier international forum on humanoid robotics, featuring public forums, workshops and tutorials, and two days of research presentations.
-
-[More info / RSVP →](https://2026.ieee-humanoids.org/)
-
 ### AUTONOMOUS 2027 <span class="badge badge-robotics">🤖 Robotics</span>
 **When:** April 13–14, 2027; daily hours not yet announced (Pacific time) \
 **Where:** Pier 27, James R. Herman Cruise Terminal, The Embarcadero, San Francisco, CA 94111 \
