@@ -3,15 +3,15 @@
     {
       "careers_url": "https://www.amazon.jobs/content/en/teams/ftr/amazon-robotics",
       "id": "amazon-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
           "lat": 37.7879363,
           "lon": -122.4075201,
           "precision": "city",
-          "source_url": "https://www.amazon.jobs/en/jobs/10591986/manager-robotics-data-collection-ops-frontier-ai-robotics-far",
-          "verified": "2026-11-08"
+          "source_url": "https://www.amazon.jobs/en/jobs/10608666/robotics-maintenance-technician-frontier-ai-robotics-far",
+          "verified": "2026-12-20"
         },
         "boston": {
           "label": "North Reading, MA",
@@ -24,6 +24,11 @@
       },
       "name": "Amazon Robotics",
       "news": [
+        {
+          "date": "2026-12-18",
+          "headline": "The Rundown reports Amazon demonstrated FAR-Draco, a research robot that picks up, scans and sorts products.",
+          "url": "https://www.therundown.ai/news/amazon-far-draco-warehouse-robot"
+        },
         {
           "date": "2026-10-20",
           "headline": "Amazon says it is opening a second robotics and AI research lab in Berlin.",
@@ -55,7 +60,7 @@
     {
       "careers_url": "https://www.ambirobotics.com/careers",
       "id": "ambi-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Berkeley, CA",
@@ -72,11 +77,6 @@
           "date": "2026-11-05",
           "headline": "Ambi Robotics says it is installing systems at eight customer facilities ahead of peak shipping season.",
           "url": "https://www.automatedwarehouseonline.com/ambi-robotics-customers-expect-increase-peak-season-throughput/"
-        },
-        {
-          "date": "2026-09-17",
-          "headline": "Ambi Robotics reports deploying its AmbiOS agentic harness to solve a production package-placement problem.",
-          "url": "https://www.ambirobotics.com/blog/agentic-robotics"
         }
       ],
       "regions": [
@@ -88,7 +88,7 @@
     {
       "careers_url": "https://www.analog.com/en/careers.html",
       "id": "analog-devices",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -141,7 +141,7 @@
     {
       "careers_url": "https://www.apex.ai/careers",
       "id": "apex-ai",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Palo Alto, CA",
@@ -169,7 +169,7 @@
     {
       "careers_url": "https://www.bearrobotics.ai/careers",
       "id": "bear-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Redwood City, CA",
@@ -207,7 +207,7 @@
     {
       "careers_url": "https://www.berkshiregrey.com/careers/",
       "id": "berkshire-grey",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Bedford, MA",
@@ -220,6 +220,11 @@
       },
       "name": "Berkshire Grey",
       "news": [
+        {
+          "date": "2026-12-16",
+          "headline": "FedEx says tests of Berkshire Grey\u2019s Scoop trailer unloader have expanded from Connecticut to Chicago and other sites.",
+          "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/"
+        },
         {
           "date": "2026-10-29",
           "headline": "Berkshire Grey announces BG Pilot AI enhancements for trailer unloading, warehouse orchestration and precision packing.",
@@ -242,8 +247,8 @@
           "lat": 37.3361663,
           "lon": -121.890591,
           "precision": "city",
-          "source_url": "https://ats.rippling.com/en-US/bonsairoboticsmain/jobs/17740e0e-fb8c-48a6-a0fa-7bb2300b65ce",
-          "verified": "2026-10-04"
+          "source_url": "https://ats.rippling.com/en-US/bonsairoboticsmain/jobs/562b9afc-e3ba-4255-965d-f5dd959bd044",
+          "verified": "2026-12-20"
         }
       },
       "name": "Bonsai Robotics",
@@ -273,7 +278,7 @@
     {
       "careers_url": "https://bostondynamics.com/careers/",
       "id": "boston-dynamics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Waltham, MA",
@@ -286,6 +291,16 @@
       },
       "name": "Boston Dynamics",
       "news": [
+        {
+          "date": "2026-12-16",
+          "headline": "Boston Dynamics details a weeklong Atlas trial sequencing parts for the assembly line at Hyundai Motor Group Metaplant America.",
+          "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/"
+        },
+        {
+          "date": "2026-12-15",
+          "headline": "Boston Dynamics and Veho are piloting Spot robots alongside drivers for doorstep deliveries in the Boston area.",
+          "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+        },
         {
           "date": "2026-12-08",
           "headline": "Boston Dynamics adds Visual Vibration Inspection to Spot and Orbit 5.2 for detecting unusual machinery movements.",
@@ -356,7 +371,7 @@
     {
       "careers_url": "https://www.cobaltai.com/careers/",
       "id": "cobalt-ai",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -378,11 +393,6 @@
           "date": "2026-10-22",
           "headline": "Publishes its 2026 Enterprise GSOC Report on alarm overload and security operations.",
           "url": "https://www.einpresswire.com/article/951528488/cobalt-ai-report-finds-enterprise-security-teams-are-paying-a-noise-tax-as-alarm-volume-outruns-budgets-and-staff"
-        },
-        {
-          "date": "2026-09-15",
-          "headline": "Cobalt AI launches CMI SaaS for customer-managed enterprise security operations.",
-          "url": "https://www.einpresswire.com/article/942315941/cobalt-ai-launches-cmi-saas-bringing-proven-ai-judgment-to-customer-managed-security-operations"
         }
       ],
       "regions": [
@@ -394,7 +404,7 @@
     {
       "careers_url": "https://www.codemetal.ai/company#open-roles",
       "id": "code-metal",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -407,6 +417,11 @@
       },
       "name": "Code Metal",
       "news": [
+        {
+          "date": "2026-12-17",
+          "headline": "Code Metal reports a 17.6% increase in lidar detection throughput after optimizing PointPillars on existing NVIDIA hardware.",
+          "url": "https://codemetal.ai/news/unlock-more-autonomy-on-existing-hardware"
+        },
         {
           "date": "2026-12-03",
           "headline": "Code Metal reports that coding agents improve aggregate test coverage but struggle with larger projects and faithful C++-to-Rust test translation.",
@@ -428,7 +443,7 @@
     {
       "careers_url": "https://jobs.lever.co/dexterity",
       "id": "dexterity",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Redwood City, CA",
@@ -440,7 +455,13 @@
         }
       },
       "name": "Dexterity",
-      "news": [],
+      "news": [
+        {
+          "date": "2026-12-16",
+          "headline": "FedEx plans to expand its fleet of Dexterity trailer-loading robots in Hagerstown, Maryland, to 30 after the holidays.",
+          "url": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/"
+        }
+      ],
       "regions": [
         "bay"
       ],
@@ -450,7 +471,7 @@
     {
       "careers_url": "https://www.dustyrobotics.com/careers",
       "id": "dusty-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -463,6 +484,16 @@
       },
       "name": "Dusty Robotics",
       "news": [
+        {
+          "date": "2026-12-16",
+          "headline": "Dusty adds per-layout FieldPrinter productivity reports and daily log exports to its redesigned portal.",
+          "url": "https://support.dustyrobotics.com/hc/en-us/articles/60241979766427-December-2026-Release-Notes-Productivity-Reports-and-New-Portal-Designs"
+        },
+        {
+          "date": "2026-12-14",
+          "headline": "Holman announces an investment in Dusty Robotics and a partnership to help construction firms adopt FieldPrint.",
+          "url": "https://www.holman.com/resources/holman-announces-investment-strategic-partnership-with-dusty-robotics/"
+        },
         {
           "date": "2026-11-11",
           "headline": "Releases rebuilt Revit plugin for direct construction-layout uploads to Dusty Portal without an AutoCAD cleanup step.",
@@ -493,7 +524,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/ekarobotics",
       "id": "eka-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Cambridge, MA",
@@ -521,7 +552,7 @@
     {
       "careers_url": "https://www.familiarmachines.com/careers",
       "id": "familiar-machines",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Woburn, MA",
@@ -549,7 +580,7 @@
     {
       "careers_url": "https://www.figure.ai/careers",
       "id": "figure",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Jose, CA",
@@ -581,11 +612,6 @@
           "date": "2026-09-30",
           "headline": "Retires most of its Figure 02 robot fleet as Figure 03 deployment expands.",
           "url": "https://www.figure.ai/news/f-02-decommission"
-        },
-        {
-          "date": "2026-09-17",
-          "headline": "Introduces Helix 2.5 and demonstrates zero-shot humanoid tasks in 30 previously unseen homes.",
-          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization"
         }
       ],
       "regions": [
@@ -611,6 +637,11 @@
       "name": "Formlabs",
       "news": [
         {
+          "date": "2026-12-10",
+          "headline": "Formlabs releases PreForm 3.66.0 with reusable support profiles, automatic support regeneration and packing across multiple builds.",
+          "url": "https://formlabs.com/support/PreForm-Release-Notes/"
+        },
+        {
           "date": "2026-10-14",
           "headline": "Introduces the Form Studio 1 resin 3D printer, with orders starting at $699 and shipping scheduled for November 16.",
           "url": "https://formlabs.com/company/press/formlabs-introduces-form-studio-1/"
@@ -625,9 +656,14 @@
     {
       "careers_url": "https://foxglove.dev/careers",
       "id": "foxglove",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "name": "Foxglove",
       "news": [
+        {
+          "date": "2026-12-15",
+          "headline": "Foxglove 3.8.0 adds pause and rewind for live robot data on Pro and Enterprise plans and expands FoxQL search and filtering.",
+          "url": "https://docs.foxglove.dev/changelog/foxglove/v3.8.0"
+        },
         {
           "date": "2026-11-17",
           "headline": "Foxglove launches Automations and Datasets for robot-data triage and versioned training sets.",
@@ -653,7 +689,7 @@
     {
       "careers_url": null,
       "id": "gaia-ai",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "name": "Gaia AI",
       "news": [],
       "regions": [
@@ -665,7 +701,7 @@
     {
       "careers_url": "https://generalistai.com/careers",
       "id": "generalist-ai",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Mateo, CA",
@@ -680,8 +716,8 @@
           "lat": 42.3875968,
           "lon": -71.0994968,
           "precision": "city",
-          "source_url": "https://jobs.ashbyhq.com/generalist/a53c8139-024f-41b5-a1b6-b7006c2b33cd",
-          "verified": "2026-10-04"
+          "source_url": "https://jobs.ashbyhq.com/generalist",
+          "verified": "2026-12-20"
         }
       },
       "name": "Generalist AI",
@@ -702,7 +738,7 @@
     {
       "careers_url": "https://hello-robot.com/careers/",
       "id": "hello-robot",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Martinez, CA",
@@ -750,7 +786,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/innate/",
       "id": "innate",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Palo Alto, CA",
@@ -778,7 +814,7 @@
     {
       "careers_url": "https://www.inorbit.ai/company",
       "id": "inorbit",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -790,13 +826,7 @@
         }
       },
       "name": "InOrbit",
-      "news": [
-        {
-          "date": "2026-09-15",
-          "headline": "InOrbit releases OpenRobOps open-source fleet management with an ISO 21423 reference implementation.",
-          "url": "https://www.inorbit.ai/blog/openrobops-release"
-        }
-      ],
+      "news": [],
       "regions": [
         "bay"
       ],
@@ -806,7 +836,7 @@
     {
       "careers_url": "https://www.intrinsic.ai/careers",
       "id": "intrinsic",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Mountain View, CA",
@@ -839,7 +869,7 @@
     {
       "careers_url": "https://careers.irobot.com/",
       "id": "irobot",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Bedford, MA",
@@ -867,19 +897,24 @@
     {
       "careers_url": "https://locusrobotics.com/company/careers/",
       "id": "locus-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Wilmington, MA",
           "lat": 42.5464828,
           "lon": -71.1736669,
           "precision": "city",
-          "source_url": "https://locusrobotics.com/company/contact-us",
-          "verified": "2026-10-04"
+          "source_url": "https://locusrobotics.com/company/careers/",
+          "verified": "2026-12-20"
         }
       },
       "name": "Locus Robotics",
       "news": [
+        {
+          "date": "2026-12-16",
+          "headline": "GXO deploys 38 Locus robots to pick and restock goods for GB Brands in Roermond, the Netherlands.",
+          "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-deploys-tailored-locus-robotics-solution-boost-productivity"
+        },
         {
           "date": "2026-12-10",
           "headline": "Locus reports reaching 9 billion customer picks on November 24 as it marks a decade of warehouse automation.",
@@ -910,7 +945,7 @@
     {
       "careers_url": "https://www.mathworks.com/company/jobs/opportunities.html",
       "id": "mathworks",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Santa Clara, CA",
@@ -962,7 +997,7 @@
     {
       "careers_url": "https://ouster.com/company/careers",
       "id": "ouster",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -1030,19 +1065,29 @@
     {
       "careers_url": "https://www.pi.website/join-us",
       "id": "physical-intelligence",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
           "lat": 37.7879363,
           "lon": -122.4075201,
           "precision": "city",
-          "source_url": "https://www.pi.website/join-us",
-          "verified": "2026-10-04"
+          "source_url": "https://jobs.ashbyhq.com/physicalintelligence",
+          "verified": "2026-12-20"
         }
       },
       "name": "Physical Intelligence",
       "news": [
+        {
+          "date": "2026-12-17",
+          "headline": "Reuters reports, citing a source, that Physical Intelligence raised over $1.5 billion in a round led by Avenir and Lux Capital.",
+          "url": "https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376"
+        },
+        {
+          "date": "2026-12-16",
+          "headline": "Physical Intelligence introduces \u03c01, a model that learns from robot actions alongside other data to plan and execute multistep tasks.",
+          "url": "https://www.pi.website/blog/pi1"
+        },
         {
           "date": "2026-10-13",
           "headline": "Physical Intelligence opens its Pi API beta for robot-model fine-tuning and hosted inference.",
@@ -1063,7 +1108,7 @@
     {
       "careers_url": "https://www.picklerobot.com/careers",
       "id": "pickle-robot-company",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Boston, MA",
@@ -1075,7 +1120,13 @@
         }
       },
       "name": "Pickle Robot Company",
-      "news": [],
+      "news": [
+        {
+          "date": "2026-12-18",
+          "headline": "Unity details how Pickle Robot tests its production autonomy and control software in a simulator called Dillusion.",
+          "url": "https://unity.com/resources/pickle-robot-simulation"
+        }
+      ],
       "regions": [
         "boston"
       ],
@@ -1085,19 +1136,25 @@
     {
       "careers_url": "https://www.ycombinator.com/companies/polymath-robotics/jobs",
       "id": "polymath-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
           "lat": 37.7879363,
           "lon": -122.4075201,
           "precision": "city",
-          "source_url": "https://www.ycombinator.com/companies/polymath-robotics/jobs/AyzuzKw-applications-engineer-san-francisco",
-          "verified": "2026-10-04"
+          "source_url": "https://www.ycombinator.com/companies/polymath-robotics/jobs/47JyPFG-applications-engineer-san-francisco",
+          "verified": "2026-12-20"
         }
       },
       "name": "Polymath Robotics",
-      "news": [],
+      "news": [
+        {
+          "date": "2026-12-15",
+          "headline": "Stueve Construction describes an autonomous fertilizer loader prototype in Nebraska built with KSI and Polymath Robotics.",
+          "url": "https://omny.fm/shows/the-scoop/the-scoop-podcast-40-under-40-autonomous-fertilizer-loaders-shared-risk-agronomy-and-what-retailers-need-from-suppliers"
+        }
+      ],
       "regions": [
         "bay"
       ],
@@ -1107,7 +1164,7 @@
     {
       "careers_url": "https://jobs.ashbyhq.com/reframesystems",
       "id": "reframe-systems",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "North Billerica, MA",
@@ -1193,7 +1250,7 @@
     {
       "careers_url": "https://www.simberobotics.com/about/work-at-simbe",
       "id": "simbe-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "Burlingame, CA",
@@ -1206,6 +1263,11 @@
       },
       "name": "Simbe Robotics",
       "news": [
+        {
+          "date": "2026-12-15",
+          "headline": "Bristol Farms expands its use of Simbe\u2019s Tally shelf-scanning robots across the grocery chain.",
+          "url": "https://www.simberobotics.com/about/newsroom/bristol-farms-expands-simbe-chainwide-as-shelf-data-powers-its-stores-and-online-business"
+        },
         {
           "date": "2026-12-07",
           "headline": "The Aspen Times reports Simbe's Tally robots are operating at Kroger-owned City Market stores across Colorado's Western Slope.",
@@ -1241,7 +1303,7 @@
     {
       "careers_url": "https://www.skydio.com/careers",
       "id": "skydio",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Mateo, CA",
@@ -1254,6 +1316,11 @@
       },
       "name": "Skydio",
       "news": [
+        {
+          "date": "2026-12-17",
+          "headline": "Axon reports hundreds of public safety agencies have adopted its drone first responder programs powered by Skydio.",
+          "url": "https://axon.com/newsroom/press-releases/axon-air-drone-as-first-responder-programs-cutting-response-times"
+        },
         {
           "date": "2026-11-19",
           "headline": "Skydio opens a Toronto-based Canadian operation with local sales, support and Canadian cloud hosting.",
@@ -1305,7 +1372,7 @@
     {
       "careers_url": "https://www.symbotic.com/careers/jobs/",
       "id": "symbotic",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Wilmington, MA",
@@ -1354,7 +1421,7 @@
     {
       "careers_url": "https://tutorintelligence.com/careers",
       "id": "tutor-intelligence",
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Watertown, MA",
@@ -1393,7 +1460,7 @@
     {
       "careers_url": "https://www.vecnarobotics.com/company/careers/",
       "id": "vecna-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "boston": {
           "label": "Waltham, MA",
@@ -1421,7 +1488,7 @@
     {
       "careers_url": "https://www.waldenrobotics.com/careers",
       "id": "walden-robotics",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "San Francisco, CA",
@@ -1468,7 +1535,7 @@
     {
       "careers_url": null,
       "id": "willow-garage",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "name": "Willow Garage (historical)",
       "news": [],
       "regions": [
@@ -1480,7 +1547,7 @@
     {
       "careers_url": "https://www.zipline.com/careers",
       "id": "zipline",
-      "last_verified": "2026-12-13",
+      "last_verified": "2026-12-20",
       "locations": {
         "bay": {
           "label": "South San Francisco, CA",
@@ -1493,6 +1560,11 @@
       },
       "name": "Zipline",
       "news": [
+        {
+          "date": "2026-12-18",
+          "headline": "Zipline and Amazon sign an agreement for drone delivery from select Amazon Now and Same-Day sites beginning in 2027.",
+          "url": "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+        },
         {
           "date": "2026-12-08",
           "headline": "Zipline highlights preprint studies associating its African health-logistics programs with more treatment and fewer supply-related referrals.",
